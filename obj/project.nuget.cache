@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "LqRz6d9qHHY=",
+  "success": true,
+  "projectFilePath": "C:\\Repositories\\app_gerenciador_tarefa\\app_gerenciador_tarefa.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vinis\\AppData\\Local\\Temp\\dotnet-cli\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.7\\microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
+    "C:\\Users\\vinis\\AppData\\Local\\Temp\\dotnet-cli\\.nuget\\packages\\microsoft.extensions.apidescription.server\\10.0.0\\microsoft.extensions.apidescription.server.10.0.0.nupkg.sha512",
+    "C:\\Users\\vinis\\AppData\\Local\\Temp\\dotnet-cli\\.nuget\\packages\\microsoft.openapi\\2.3.0\\microsoft.openapi.2.3.0.nupkg.sha512",
+    "C:\\Users\\vinis\\AppData\\Local\\Temp\\dotnet-cli\\.nuget\\packages\\swashbuckle.aspnetcore\\10.0.1\\swashbuckle.aspnetcore.10.0.1.nupkg.sha512",
+    "C:\\Users\\vinis\\AppData\\Local\\Temp\\dotnet-cli\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\10.0.1\\swashbuckle.aspnetcore.swagger.10.0.1.nupkg.sha512",
+    "C:\\Users\\vinis\\AppData\\Local\\Temp\\dotnet-cli\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\10.0.1\\swashbuckle.aspnetcore.swaggergen.10.0.1.nupkg.sha512",
+    "C:\\Users\\vinis\\AppData\\Local\\Temp\\dotnet-cli\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\10.0.1\\swashbuckle.aspnetcore.swaggerui.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

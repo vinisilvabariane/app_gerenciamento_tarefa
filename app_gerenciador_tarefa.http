@@ -1,0 +1,6 @@
+@app_gerenciador_tarefa_HostAddress = http://localhost:5050
+
+GET {{app_gerenciador_tarefa_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
